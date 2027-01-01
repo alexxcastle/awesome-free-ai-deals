@@ -56,6 +56,7 @@ Production-usable inference APIs that issue real API keys without upfront billin
 | **[DeepSeek Chat & API](https://www.aideals.here/deals/deepseek-api-free)** | Free Web Chat + Low-Cost API | ✅ | Free web/mobile DeepSeek-V3 & R1 plus ultra-cheap OpenAI-compatible API with caching & off-peak discounts. *Caveat:* Free API starter grants vary by region/period; verify EU/US compliance for sensitive data. |
 | **[Hugging Face Spaces & ZeroGPU](https://www.aideals.here/deals/huggingface-zerogpu)** | Free Inference API + ZeroGPU | ✅ | Free public CPU Spaces (Gradio/Streamlit), monthly Inference Providers credits & daily runs on public ZeroGPU Spaces. *Caveat:* Modest free inference quota; hosting your own ZeroGPU Space requires HF PRO ($9/mo). |
 | **[Perplexity Pro Partner Deals](https://www.aideals.here/deals/perplexity-pro-partner-perks)** | Free Tier + 3–12 Mo Partner Promos | ✅ | Live-cited AI search engine; frequently bundled free via telecom carriers, Revolut Metal/Ultra & student perks. *Caveat:* Partner codes depend on country/carrier/card tier and are time-limited. |
+| **[BuildItOmi Arka API](https://arka.builditomi.com/limits)** | 10M Tokens, Once per Account | ✅ | OpenAI-compatible API for Arka 1.3 Max, BuildItOmi's own model: text, images and audio in, 262,144 tokens of context, no requests-per-minute limit. *Caveat:* The tokens are given once and do not refill; after them it is $0.10 per million tokens in and $0.40 out. |
 
 ---
 
